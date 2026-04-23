@@ -1,0 +1,15 @@
+('Total Revenue', '293,812,000', '281,724,000', '245,122,000', '211,915,000', '198,270,000')
+         76 function calls in 2.254 seconds
+
+   Ordered by: cumulative time
+   List reduced from 58 to 5 due to restriction <5>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    2.254    2.254 /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:512(run)
+        1    0.000    0.000    2.253    2.253 /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1178(communicate)
+        2    0.000    0.000    2.253    1.126 /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1272(wait)
+        2    0.000    0.000    2.253    1.126 /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2031(_wait)
+        1    0.000    0.000    2.253    2.253 /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2018(_try_wait)
+
+
+

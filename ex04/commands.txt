@@ -1,0 +1,21 @@
+python3 -m cProfile -s tottime financial.py 'MSFT' 'Total Revenue'  > profiling-sleep.txt
+python3 -m cProfile -s tottime financial.py 'MSFT' 'Total Revenue'  > profiling-tottime.txt
+python3 -m cProfile -s tottime financial_enhanced.py 'MSFT' 'Total Revenue'  > profiling-http.txt
+python3 -m cProfile -s ncalls financial_enhanced.py 'MSFT' 'Total Revenue'  > profiling-ncalls.txt
+
+python3 -c "
+import pstats
+import io
+import cProfile
+import subprocess
+profiler = cProfile.Profile()
+profiler.enable()
+subprocess.run(['./financial_enhanced.py', 'MSFT', 'Total Revenue']);
+profiler.disable()
+stats = pstats.Stats(profiler)
+stats.sort_stats('cumtime')
+output = io.StringIO()
+stats.stream = output 
+stats.print_stats(5)
+print(output.getvalue())
+" > pstats-cumulative.txt
